@@ -1,0 +1,118 @@
+@import 'tailwindcss';
+
+@theme {
+    /* couleurs */
+    --color-blue-50: #C4DEFD;
+    --color-blue-100: #4F9CF9;
+    --color-blue-200: #043873;
+    --color-blue-300: #111519;
+    --color-yellow-50: #FFE492;
+    --color-white-300: #FFFFFF;
+
+    /* breakpoint */
+    --breakpoint-sm: 320px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1152px;
+    --breakpoint-xl: 1440px;
+    --breakpoint-2xl: 1920px;
+}
+
+/* .btn {
+    @apply py-5 px-8 rounded-lg;
+
+}
+
+.btn-primary {
+    @apply bg-blue-100 text-white;
+} */
+
+.bg-image-class {
+    background-image: url('../Images/bg-header.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-imag-class {
+    background-image: url('../Images/backgound-1.png');
+    background-size: 15%;
+    background-position: left;
+    height: 10%;
+    background-repeat: no-repeat;
+
+}
+
+.bg-image1-class {
+    background-image: url('../Images/title-underline.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: 100% 0.6em;
+    padding-right: 2em;
+}
+
+.bg-image0-class {
+    background-image: url('../Images/title-underline.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: 100% 1em;
+    Padding-bottom: 0.2em;
+    padding-right: 10rem;
+}
+
+.bg-image01-class {
+    background-image: url('../Images/title-underline.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: 100% 0.7em;
+    padding-right: 2em;
+}
+
+.bg-image2-class {
+    background-image: url('../Images/title-underline.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: 100% 0.7em;
+    padding-right: 10rem;
+}
+
+.bg-image3-class {
+    background-image: url('../Images/title-underline-blue.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: 100% 0.4em;
+    padding-right: 0.4em;
+    padding-left: 0.2em;
+}
+
+*/ {
+    position: relative;
+    z-index: 1;
+}
+
+.bg-imag3-class {
+    background-image: url('../Images/backgound-1.png');
+    background-size: 40%;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+.bg-image01-class {
+    background-image: url('../Images/title-underline.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: 100% 1em;
+    padding-right: 2em;
+}
+.bg-imag4-class {
+    background-image: url('../Images/bg-header.png');
+    background-size: 100% ;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.bg-imag5-class {
+    background-image: url('../Images/title-underline.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: 100% 1em;
+    padding-right: 2em;
+    padding-left: 0.3em;
+}
